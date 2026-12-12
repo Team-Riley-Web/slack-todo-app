@@ -124,7 +124,7 @@ importers:
   packages/db:
     dependencies:
       '@electric-sql/pglite':
-        specifier: ^0.6.2
+        specifier: ^0.6.3
         version: 0.6.3
       pg:
         specifier: ^8.23.1
